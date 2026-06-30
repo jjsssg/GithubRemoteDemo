@@ -14,5 +14,9 @@ namespace WpfGitTest.Login
             //登录成功
             MessageBox.Show("1111111");
         }
+        private void ExitLogin()
+        {
+            //登录退出
+        }
     }
 }
