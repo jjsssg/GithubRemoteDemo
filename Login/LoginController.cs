@@ -12,5 +12,9 @@ namespace WpfGitTest.Login
         {
            //登录成功
         }
+        private void ExitLogin()
+        {
+            //登录退出
+        }
     }
 }
