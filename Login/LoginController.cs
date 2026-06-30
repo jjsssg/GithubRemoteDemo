@@ -8,5 +8,9 @@ namespace WpfGitTest.Login
 {
     class LoginController
     {
+        private void OnLogin()
+        {
+
+        }
     }
 }
