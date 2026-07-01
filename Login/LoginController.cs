@@ -19,5 +19,9 @@ namespace WpfGitTest.Login
             //登录退出
             MessageBox.Show("Unlogin");
         }
+        private void RegiteUser()
+        {
+
+        }
     }
 }
