@@ -23,5 +23,11 @@ namespace WpfGitTest.Login
         {
 
         }
+
+
+        private void AddUser()
+        {
+
+        }
     }
 }
