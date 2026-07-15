@@ -22,13 +22,13 @@ namespace WpfGitTest.Login
         private void RegiteUser()
         {
            //注册成功
-            MessageBox.Show("RegiteSuccess");
+            MessageBox.Show("RegiteSuccess");  
         }
 
 
         private void AddUser()
         {
-
+            //添加成功
         }
     }
 }
