@@ -21,7 +21,8 @@ namespace WpfGitTest.Login
         }
         private void RegiteUser()
         {
-
+           //注册成功
+            MessageBox.Show("RegiteSuccess");
         }
 
 
